@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "schema_version": 1,
+    "save_id": null,
+    "created_at": null,
+    "updated_at": null,
+    "playtime_seconds": 0,
+    "recovery": {
+      "used": false,
+      "reason": null,
+      "last_recovered_at": null
+    }
+  },
+
+  "world": {
+    "map_id": null,
+
+    "player_position": {
+      "x": null,
+      "y": null,
+      "facing": null
+    },
+
+    "last_good_position": {
+      "map_id": null,
+      "x": null,
+      "y": null
+    }
+  },
+
+  "player": {
+    "id": "hero",
+    "name": null,
+
+    "level": 1,
+    "exp": 0,
+    "gold": 0,
+
+    "stats": {
+      "max_hp": null,
+      "hp": null,
+      "max_mp": null,
+      "mp": null,
+      "atk": null,
+      "def": null
+    },
+
+    "status_effects": [],
+
+    "inventory": {},
+
+    "equipment": {
+      "weapon": null,
+      "armor": null,
+      "accessory": null
+    }
+  },
+
+  "flags": {}
+}
